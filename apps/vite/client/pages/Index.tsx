@@ -46,9 +46,9 @@ export default function Index() {
   return (
     <main className="min-h-screen bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <AppHeader counts={counts} />
-      <div className="mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-xl px-ds-xl py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
+      <div className="mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
         <PatientQueue patients={sorted} selectedId={selected?.id ?? null} onSelect={setSelectedId} />
-        <div className="flex min-w-0 flex-col gap-ds-xl" data-oid="0ac3bbee39" data-oid-text-editable="false">
+        <div className="order-first flex min-w-0 flex-col gap-ds-lg md:gap-ds-xl xl:order-none" data-oid="0ac3bbee39" data-oid-text-editable="false">
           <ObservationInput onSubmit={handleSubmit} />
           {selected && <TriageResultPanel result={selected} />}
         </div>

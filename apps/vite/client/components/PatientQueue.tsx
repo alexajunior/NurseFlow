@@ -19,9 +19,9 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
           {patients.length} patients
         </span>
       </div>
-      <ul className="flex flex-col gap-ds-sm" data-oid="32a8d3e8b5">
+      <ul className="-mx-ds-md flex snap-x gap-ds-sm overflow-x-auto px-ds-md pb-ds-xs md:-mx-ds-xl md:px-ds-xl xl:mx-0 xl:flex-col xl:overflow-visible xl:px-0 xl:pb-0" data-oid="32a8d3e8b5">
         {patients.map((p, index) => (
-          <li key={p.id} data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">
+          <li key={p.id} className="w-[260px] shrink-0 snap-start xl:w-auto" data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">
             <button
               type="button"
               data-index={index}
