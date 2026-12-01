@@ -1,4 +1,4 @@
-# Web app source code
+# NurseFlow
 
 A React, TypeScript and Vite web app. All of its code runs in the browser. It has no server code.
 
