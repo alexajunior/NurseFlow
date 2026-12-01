@@ -23,15 +23,15 @@ export function TriageResultPanel({ result }: Props) {
     <section className="flex flex-col gap-ds-lg" data-oid="4e863a104a" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div
         data-risk={result.risk}
-        className="rounded-xl border border-border border-l-[6px] border-l-success bg-card p-ds-lg text-foreground data-[risk=elevated]:border-l-warning data-[risk=high]:border-l-destructive" data-oid="d83df5ca37"
+        className="rounded-xl border border-border/60 bg-card p-ds-xl text-foreground shadow-sm" data-oid="d83df5ca37"
       >
         <div className="flex items-start justify-between gap-ds-lg" data-oid="5e3eebffea">
           <div data-oid="e45e844017">
-            <p data-risk={result.risk} className="flex items-center gap-ds-sm text-label font-semibold uppercase text-success data-[risk=elevated]:text-warning-foreground data-[risk=high]:text-destructive" data-oid="11baf66601" data-oid-text-editable="false">
+            <p data-risk={result.risk} className="flex items-center gap-ds-sm w-fit rounded-full bg-success/10 px-ds-md py-ds-xs text-label font-semibold text-success data-[risk=elevated]:bg-warning/40 data-[risk=elevated]:text-warning-foreground data-[risk=high]:bg-destructive/10 data-[risk=high]:text-destructive" data-oid="11baf66601" data-oid-text-editable="false">
               <RiskIcon className="h-5 w-5" />
               {riskText[result.risk].tag}
             </p>
-            <h2 className="mt-ds-sm font-display text-[2rem] font-bold leading-[1.05] tracking-[-0.025em]" data-oid="2124532731">{result.headline}</h2>
+            <h2 className="mt-ds-md font-display text-[2.25rem] font-bold leading-[1.1] tracking-[-0.03em]" data-oid="2124532731">{result.headline}</h2>
             <p className="mt-ds-xs text-body text-muted-foreground" data-oid="7ab0b89950">{riskText[result.risk].sub}</p>
           </div>
           <div className="shrink-0 text-right" data-oid="75edf071b6" data-oid-text-editable="false" data-oid-text-source="element:p|element:time|expression:3314972732bc">
@@ -45,7 +45,7 @@ export function TriageResultPanel({ result }: Props) {
         <blockquote className="mt-ds-md border-t border-border pt-ds-md text-label font-normal italic text-muted-foreground" data-oid="31a8110610" data-oid-text-editable="false" data-oid-text-source="text|expression:d73cee26680c|text">“{result.input}”</blockquote>
       </div>
 
-      <div className="grid grid-cols-5 divide-x divide-border rounded-xl border border-border bg-card" data-oid="4a617a1349">
+      <div className="grid grid-cols-5 divide-x divide-border/60 rounded-xl border border-border/60 bg-card shadow-sm" data-oid="4a617a1349">
         <div className="px-ds-lg py-ds-md" data-oid="de709a66cb">
           <p className="flex items-center gap-ds-xs text-caption font-medium text-muted-foreground" data-oid="f18801582e"><Thermometer className="h-3.5 w-3.5" data-oid="ebf8094833" />Temperature</p>
           <p className="mt-ds-xs font-heading text-[1.5rem] font-semibold text-foreground" data-oid="c2f650dd0c">{dash(v.tempF, "°F")}</p>
@@ -69,8 +69,8 @@ export function TriageResultPanel({ result }: Props) {
       </div>
 
       <div className="grid grid-cols-[1.3fr_1fr] gap-ds-lg" data-oid="8590f95614">
-        <div className="rounded-xl border border-border bg-card p-ds-lg" data-oid="67c0a9fce9">
-          <h3 className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="31bd0b1f10">Next steps</h3>
+        <div className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm" data-oid="67c0a9fce9">
+          <h3 className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="31bd0b1f10">Next steps</h3>
           <ol className="mt-ds-md flex flex-col gap-ds-sm" data-oid="4bbe45adef">
             {result.actions.map((a, index) => (
               <li key={a} className="flex items-start gap-ds-md text-body text-foreground" data-oid="1a6c35bd6b" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="element:span|expression:86f7e437faa5">
@@ -80,8 +80,8 @@ export function TriageResultPanel({ result }: Props) {
             ))}
           </ol>
         </div>
-        <div className="rounded-xl border border-border bg-card p-ds-lg" data-oid="07239df876">
-          <h3 className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="21c19840f6">Timeline</h3>
+        <div className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm" data-oid="07239df876">
+          <h3 className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="21c19840f6">Timeline</h3>
           <ol className="relative mt-ds-md flex flex-col gap-ds-lg border-l-2 border-secondary-foreground/20 pl-ds-lg" data-oid="ac163ccdc2">
             {result.timeline.map((t, index) => (
               <li key={t.at + index} className="relative" data-oid="75d94a5ecf" data-oid-shared="true" data-oid-instance-targetable="true">

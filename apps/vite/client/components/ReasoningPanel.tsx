@@ -9,9 +9,9 @@ const stepTitles = ["Extract identity & vitals", "Classify risk", "Check safety 
 
 export function ReasoningPanel({ result }: Props) {
   return (
-    <aside className="flex flex-col gap-ds-lg" data-oid="0d5547a4ee" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:9dea4fa54274|element:p">
-      <div className="rounded-xl border border-border bg-card p-ds-lg" data-oid="b2d1276f88">
-        <h2 className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="704685dc63">Safety checks</h2>
+    <aside className="flex flex-col gap-ds-lg" data-oid="0d5547a4ee" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:c465a370c8bb|element:p">
+      <div className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm" data-oid="b2d1276f88">
+        <h2 className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="704685dc63">Safety checks</h2>
         <ul className="mt-ds-md flex flex-col gap-ds-sm" data-oid="0a67710c92">
           {result.safety.map((s, index) => (
             <li
@@ -36,8 +36,8 @@ export function ReasoningPanel({ result }: Props) {
         </ul>
       </div>
 
-      <div className="rounded-xl border border-border bg-card p-ds-lg text-foreground" data-oid="82ab242244">
-        <h2 className="flex items-center gap-ds-sm font-heading text-[1.25rem] font-semibold" data-oid="547a3ed0b2">
+      <div className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm text-foreground" data-oid="82ab242244">
+        <h2 className="flex items-center gap-ds-sm font-heading text-[1.25rem] font-semibold tracking-[-0.02em]" data-oid="547a3ed0b2">
           <Brain className="h-5 w-5 text-primary" data-oid="4c1b6bab6e" />
           How I got here
         </h2>
@@ -55,8 +55,8 @@ export function ReasoningPanel({ result }: Props) {
       </div>
 
       {result.findings.length > 0 && (
-        <div className="rounded-xl border border-border bg-card p-ds-lg" data-oid="d5e9a6da15">
-          <h2 className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="6393180d29">Flagged findings</h2>
+        <div className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm" data-oid="d5e9a6da15">
+          <h2 className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="6393180d29">Flagged findings</h2>
           <ul className="mt-ds-md flex flex-col gap-ds-sm" data-oid="698ed4f308">
             {result.findings.map((f, index) => (
               <li key={f.label + index} className="flex items-center justify-between gap-ds-sm border-b border-border pb-ds-sm last:border-b-0 last:pb-0" data-oid="ef13b07791" data-oid-shared="true" data-oid-instance-targetable="true">

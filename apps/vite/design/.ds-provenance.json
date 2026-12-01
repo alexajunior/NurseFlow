@@ -3,69 +3,69 @@
   "contrast": [
     {
       "pair": "base",
-      "ratio": 15.3,
+      "ratio": 15.45,
       "level": "AAA",
       "advisory": false
     },
     {
       "pair": "card",
-      "ratio": 15.3,
+      "ratio": 16.81,
       "level": "AAA",
       "advisory": false
     },
     {
       "pair": "popover",
-      "ratio": 15.3,
+      "ratio": 16.81,
       "level": "AAA",
       "advisory": false
     },
     {
       "pair": "primary",
-      "ratio": 6.79,
+      "ratio": 4.69,
       "level": "AA",
       "advisory": false
     },
     {
       "pair": "secondary",
-      "ratio": 10.06,
+      "ratio": 13.55,
       "level": "AAA",
       "advisory": false
     },
     {
       "pair": "muted",
-      "ratio": 6.22,
+      "ratio": 4.66,
       "level": "AA",
       "advisory": false
     },
     {
       "pair": "accent",
-      "ratio": 9.65,
-      "level": "AAA",
+      "ratio": 6.1,
+      "level": "AA",
       "advisory": false
     },
     {
       "pair": "destructive",
-      "ratio": 6.61,
+      "ratio": 5.37,
       "level": "AA",
       "advisory": false
     },
     {
       "pair": "success",
-      "ratio": 5.67,
+      "ratio": 5.39,
       "level": "AA",
       "advisory": true
     },
     {
       "pair": "warning",
-      "ratio": 6.39,
-      "level": "AA",
+      "ratio": 8.3,
+      "level": "AAA",
       "advisory": true
     }
   ],
   "warnings": [],
-  "sourceHash": "4efe32a6cd3a767409356996cbdf18b0442063730dec559d05fcc203ec55347b",
-  "documentHash": "79603e8bd49bcc08f5956c44589d874a451dcbcd23682539c0ea8c433e256827",
-  "compiledHash": "2b9df09a021ab047d9b84cc7befd936013b611ec7944cadc1808870948255628",
-  "fontLoadingHash": "f8d2bdf2db84f9349e7a6dc4739209cd80fa3cf18fdb19151ea89ae07e494b00",
+  "sourceHash": "623ae9dd6f19fe23d38fd29d0b05caeb98b08787a8c04d3f206690ae66c72eae",
+  "documentHash": "bb6f67747ce02a46d235686a973867072ecf5e7759414e8da22e9e6054c835ed",
+  "compiledHash": "627d83aa0e67c1bdafb26163bf030b09a9679b3c8deb61792129825b67ff97b4",
+  "fontLoadingHash": "ac8e16b281c147811da069cce5b230327248d932393fae713afbb7e186f4e713",
   "compilerVersion": 1
 }

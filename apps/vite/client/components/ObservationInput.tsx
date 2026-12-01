@@ -15,8 +15,8 @@ export function ObservationInput({ onSubmit }: Props) {
   }
 
   return (
-    <section className="rounded-xl border border-border bg-card p-ds-lg" data-oid="bafde9f631" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
-      <label htmlFor="observation" className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="d8507ad806">
+    <section className="rounded-xl border border-border/60 bg-card p-ds-lg shadow-sm" data-oid="bafde9f631" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
+      <label htmlFor="observation" className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="d8507ad806">
         New observation
       </label>
       <p className="mt-ds-xs text-label font-normal text-muted-foreground" data-oid="01628e92f2">
@@ -31,7 +31,7 @@ export function ObservationInput({ onSubmit }: Props) {
         }}
         rows={3}
         placeholder="e.g. Maria fever 102 pulse 115, bp 118/76, sats 96, NKDA"
-        className="mt-ds-md w-full resize-none rounded-lg border border-input bg-background p-ds-md text-body text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/30" data-oid="7e87646099"
+        className="mt-ds-md w-full resize-none rounded-lg border border-transparent bg-muted p-ds-md text-body text-foreground placeholder:text-muted-foreground focus:border-primary focus:bg-card focus:outline-none focus:ring-4 focus:ring-ring/30" data-oid="7e87646099"
       />
       <div className="mt-ds-md flex items-center justify-between gap-ds-md" data-oid="d6b3056cb0">
         <div className="flex flex-wrap items-center gap-ds-sm" data-oid="c129e73d23">
