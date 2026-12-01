@@ -1,15 +1,16 @@
-import { Users } from "lucide-react"
+import { Users, X } from "lucide-react"
 import type { TriageResult } from "../lib/triage"
 
 interface Props {
   patients: TriageResult[]
   selectedId: string | null
   onSelect: (id: string) => void
+  onRemove: (id: string) => void
 }
 
 const riskLabel = { high: "High risk", elevated: "Elevated", stable: "Stable" }
 
-export function PatientQueue({ patients, selectedId, onSelect }: Props) {
+export function PatientQueue({ patients, selectedId, onSelect, onRemove }: Props) {
   return (
     <aside className="flex flex-col gap-ds-md" data-oid="c008fa744a" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="flex items-center justify-between" data-oid="1b690b40a9">
@@ -19,9 +20,9 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
           {patients.length} patients
         </span>
       </div>
-      <ul className="-mx-ds-md flex snap-x gap-ds-sm overflow-x-auto px-ds-md pb-ds-xs md:-mx-ds-xl md:px-ds-xl xl:mx-0 xl:flex-col xl:overflow-visible xl:px-0 xl:pb-0" data-oid="32a8d3e8b5">
+      <ul className="-mx-ds-md flex snap-x gap-ds-sm overflow-x-auto px-ds-md pb-ds-xs md:-mx-ds-xl md:px-ds-xl xl:mx-0 xl:flex-col xl:overflow-visible xl:px-0 xl:pb-0" data-oid="32a8d3e8b5" data-oid-text-editable="false" data-oid-text-source="expression:c64a1f799df1|expression:c0e7045f9c11">
         {patients.map((p, index) => (
-          <li key={p.id} className="w-[260px] shrink-0 snap-start xl:w-auto" data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">
+          <li key={p.id} className="relative w-[260px] shrink-0 snap-start xl:w-auto" data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">
             <button
               type="button"
               data-index={index}
@@ -48,8 +49,21 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
                 {p.createdAt.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
               </time>
             </button>
+            <button
+              type="button"
+              aria-label={`Remove ${p.name} from queue`}
+              onClick={() => onRemove(p.id)}
+              className="absolute bottom-ds-sm right-ds-sm flex h-7 w-7 items-center justify-center rounded-full bg-muted text-muted-foreground transition-colors hover:bg-destructive/10 hover:text-destructive" data-oid="2ab3bbe63d" data-oid-shared="true" data-oid-instance-targetable="true"
+            >
+              <X className="h-4 w-4" data-oid="e590cdb113" data-oid-shared="true" data-oid-instance-targetable="true" />
+            </button>
           </li>
         ))}
+        {patients.length === 0 && (
+          <li className="w-full rounded-lg border border-dashed border-border p-ds-lg text-center text-label text-muted-foreground" data-oid="058c2015e8">
+            Queue is empty. Run a Quick Check to add a patient.
+          </li>
+        )}
       </ul>
     </aside>
   )
