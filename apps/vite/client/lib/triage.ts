@@ -45,6 +45,8 @@ export interface TriageResult {
   timeline: TimelineStep[]
   reasoning: string[]
   headline: string
+  history?: { at: Date; vitals: Vitals; risk: RiskLevel }[]
+  done?: number[]
 }
 
 const STOP_WORDS = new Set([

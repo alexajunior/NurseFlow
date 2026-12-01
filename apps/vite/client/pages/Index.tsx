@@ -1,10 +1,11 @@
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { AppHeader } from "../components/AppHeader"
 import { PatientQueue } from "../components/PatientQueue"
 import { ObservationInput } from "../components/ObservationInput"
 import { TriageResultPanel } from "../components/TriageResultPanel"
 import { ReasoningPanel } from "../components/ReasoningPanel"
 import { triage, riskOrder, type TriageResult } from "../lib/triage"
+import { loadPatients, recheckPatient, savePatients } from "../lib/patientStore"
 
 function seed(text: string, minutesAgo: number): TriageResult {
   const r = triage(text)
@@ -20,8 +21,16 @@ const initial: TriageResult[] = [
 ]
 
 export default function Index() {
-  const [patients, setPatients] = useState<TriageResult[]>(initial)
-  const [selectedId, setSelectedId] = useState<string | null>(initial[0].id)
+  const [patients, setPatients] = useState<TriageResult[]>(() => loadPatients(initial))
+  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [editingId, setEditingId] = useState<string | null>(null)
+  const [now, setNow] = useState(() => Date.now())
+
+  useEffect(() => savePatients(patients), [patients])
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 30000)
+    return () => clearInterval(t)
+  }, [])
 
   const sorted = useMemo(
     () =>
@@ -37,25 +46,57 @@ export default function Index() {
     stable: patients.filter((p) => p.risk === "stable").length,
   }
 
+  const editing = patients.find((p) => p.id === editingId) ?? null
+
   const handleSubmit = (text: string) => {
+    setNow(Date.now())
+    if (editingId) {
+      setPatients((prev) => prev.map((p) => (p.id === editingId ? recheckPatient(p, text) : p)))
+      setSelectedId(editingId)
+      setEditingId(null)
+      return
+    }
     const r = triage(text)
     setPatients((prev) => [r, ...prev])
     setSelectedId(r.id)
   }
 
+  const handleToggleStep = (id: string, index: number) => {
+    setPatients((prev) =>
+      prev.map((p) => {
+        if (p.id !== id) return p
+        const done = p.done ?? []
+        return { ...p, done: done.includes(index) ? done.filter((i) => i !== index) : [...done, index] }
+      }),
+    )
+  }
+
+  const handleReset = () => {
+    setPatients(initial.map((p) => ({ ...p, done: [], history: [] })))
+    setSelectedId(null)
+    setEditingId(null)
+  }
+
   const handleRemove = (id: string) => {
     setPatients((prev) => prev.filter((p) => p.id !== id))
     if (id === selectedId) setSelectedId(null)
+    if (id === editingId) setEditingId(null)
   }
 
   return (
     <main className="min-h-screen bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <AppHeader counts={counts} />
       <div className="mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
-        <PatientQueue patients={sorted} selectedId={selected?.id ?? null} onSelect={setSelectedId} onRemove={handleRemove} />
+        <PatientQueue patients={sorted} selectedId={selected?.id ?? null} now={now} onSelect={setSelectedId} onRemove={handleRemove} onReset={handleReset} />
         <div className="order-first flex min-w-0 flex-col gap-ds-lg md:gap-ds-xl xl:order-none" data-oid="0ac3bbee39" data-oid-text-editable="false">
-          <ObservationInput onSubmit={handleSubmit} />
-          {selected && <TriageResultPanel result={selected} />}
+          <ObservationInput editing={editing} onSubmit={handleSubmit} onCancelEdit={() => setEditingId(null)} />
+          {selected && (
+            <TriageResultPanel
+              result={selected}
+              onEdit={() => setEditingId(selected.id)}
+              onToggleStep={(i) => handleToggleStep(selected.id, i)}
+            />
+          )}
         </div>
         {selected && <ReasoningPanel result={selected} />}
       </div>
