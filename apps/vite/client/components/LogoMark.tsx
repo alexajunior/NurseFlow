@@ -1,6 +1,6 @@
 export function LogoMark() {
   return (
-    <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-md bg-gradient-to-br from-primary to-accent-foreground text-primary-foreground shadow-md ring-1 ring-inset ring-primary-foreground/20" data-oid="7770fd736e" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
+    <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-md bg-gradient-to-br from-primary to-accent-foreground text-primary-foreground shadow-md ring-2 ring-background/40" data-oid="7770fd736e" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-primary-foreground/30 to-transparent" data-oid="e0902971f5" />
       <svg viewBox="0 0 24 24" className="relative h-6 w-6" fill="none" aria-hidden="true" data-oid="1d74d3ef49">
         <path
