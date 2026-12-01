@@ -8,7 +8,7 @@ AI for busy nurses
 **Before**: 10min manual → risk of missed emergencies  
 **After**: 2sec AI triage → confident action
 
-## 🤖 How It Works (5-Step Reasoning)
+## How It Works (5-Step Reasoning)
 ```
 1. PATIENT: Extract name + vitals
 2. RISK: 🔴fever>102° 🟡fever>100° 🟢stable  
