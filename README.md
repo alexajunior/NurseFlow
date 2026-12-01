@@ -25,9 +25,6 @@ PATIENT: Maria | RISK: 🔴 HIGH FEVER | ACTION: Acetaminophen 1g, notify MD, re
 ```
 
 ## 🛠 Tech Stack
-- **Elasticsearch Agent Builder** (zero custom code)
-- Multi-step reasoning workflow
-- Serverless deployment (free tier)
 - Global WHO medical standards
 
 ## Impact Metrics
