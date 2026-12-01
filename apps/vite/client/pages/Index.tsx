@@ -84,9 +84,14 @@ export default function Index() {
   }
 
   return (
-    <main className="min-h-screen bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
+    <main className="relative min-h-screen overflow-x-clip bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <AppHeader counts={counts} />
-      <div className="mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
+      <div className="pointer-events-none fixed inset-0 overflow-hidden" data-oid="6c4b76cbfc">
+        <div className="absolute -left-40 -top-40 h-[620px] w-[620px] rounded-full bg-primary/20 blur-3xl" data-oid="2a4fe5d5c4" />
+        <div className="absolute -right-32 top-1/4 h-[520px] w-[520px] rounded-full bg-success/15 blur-3xl" data-oid="fef3fb2a9d" />
+        <div className="absolute -bottom-48 left-1/3 h-[560px] w-[560px] rounded-full bg-warning/30 blur-3xl" data-oid="19bbab1053" />
+      </div>
+      <div className="relative mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
         <PatientQueue patients={sorted} selectedId={selected?.id ?? null} now={now} onSelect={setSelectedId} onRemove={handleRemove} onReset={handleReset} />
         <div className="order-first flex min-w-0 flex-col gap-ds-lg md:gap-ds-xl xl:order-none" data-oid="0ac3bbee39" data-oid-text-editable="false">
           <ObservationInput editing={editing} onSubmit={handleSubmit} onCancelEdit={() => setEditingId(null)} />

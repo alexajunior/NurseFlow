@@ -39,9 +39,9 @@ export function ObservationInput({ editing, onSubmit, onCancelEdit }: Props) {
   return (
     <section
       data-editing={editing ? "true" : "false"}
-      className="rounded-xl border border-border/60 bg-card p-ds-md shadow-sm data-[editing=true]:border-primary data-[editing=true]:ring-4 data-[editing=true]:ring-ring/25 md:p-ds-lg" data-oid="77fba82ab9" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:textarea|expression:ed3eb5bae2f9|element:div"
+      className="rounded-xl border border-card/70 bg-gradient-to-br from-accent via-card/90 to-card/80 p-ds-md shadow-sm backdrop-blur-xl data-[editing=true]:border-primary data-[editing=true]:ring-4 data-[editing=true]:ring-ring/25 md:p-ds-lg" data-oid="77fba82ab9" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:textarea|expression:27e1a3aec7f9|element:div"
     >
-      <div className="flex items-start justify-between gap-ds-md" data-oid="cae96259e5" data-oid-text-editable="false" data-oid-text-source="element:div|expression:0a0cafcb9a7d">
+      <div className="flex items-start justify-between gap-ds-md" data-oid="cae96259e5" data-oid-text-editable="false" data-oid-text-source="element:div|expression:1b4ab961a68d">
         <div data-oid="5c5f109b4d">
           <label htmlFor="observation" className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="bcf734e128">
             {editing ? `Recheck ${editing.name}` : "New observation"}
@@ -78,7 +78,7 @@ export function ObservationInput({ editing, onSubmit, onCancelEdit }: Props) {
       />
 
       {preview && v && (
-        <div className="mt-ds-sm flex flex-wrap items-center gap-ds-xs" aria-live="polite" data-oid="b63c5a03b8" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|element:span|expression:3d9b212792f1|expression:314b7746f545|expression:20d3f8ae4708|expression:8564a9ad6b4e|expression:6c1d29bce545|expression:ed2fc21eb3da|expression:dff4f48f6d81">
+        <div className="mt-ds-sm flex flex-wrap items-center gap-ds-xs" aria-live="polite" data-oid="b63c5a03b8" data-oid-text-editable="false" data-oid-text-source="element:span|element:span|element:span|expression:a95c84cf520c|expression:d8d4eb93ed7e|expression:16ab545e1851|expression:f145d5e92b0e|expression:238ed9b36432|expression:2e480e0a169d|expression:acd44708c0d3">
           <span className="text-caption font-medium text-muted-foreground" data-oid="e3539349bf">Detected:</span>
           <span
             data-risk={preview.risk}

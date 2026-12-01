@@ -36,7 +36,7 @@ export function PatientQueue({ patients, selectedId, now, onSelect, onRemove, on
     <aside className="flex flex-col gap-ds-md" data-oid="33bde0f395" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <div className="flex items-center justify-between gap-ds-sm" data-oid="a3eb18ffd6">
         <h2 className="font-heading text-[1.25rem] font-semibold tracking-[-0.02em] text-foreground" data-oid="fa0ddf3fe8">Your queue</h2>
-        <div className="flex items-center gap-ds-sm" data-oid="8d38214807" data-oid-text-editable="false" data-oid-text-source="expression:61f5dbb57666|element:span">
+        <div className="flex items-center gap-ds-sm" data-oid="8d38214807" data-oid-text-editable="false" data-oid-text-source="expression:78cb6b440963|element:span">
           {overdue > 0 && (
             <span className="rounded-full bg-destructive/10 px-ds-sm py-0.5 text-caption font-semibold text-destructive" data-oid="d896730f79" data-oid-text-editable="false" data-oid-text-source="expression:ba2fff4051e9|text">{overdue} overdue</span>
           )}
@@ -55,7 +55,7 @@ export function PatientQueue({ patients, selectedId, now, onSelect, onRemove, on
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search name or note"
           aria-label="Search patients"
-          className="w-full rounded-full border border-border/60 bg-card py-ds-sm pl-ds-xl pr-ds-md text-label text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-4 focus:ring-ring/25" data-oid="682c8b6ef2"
+          className="w-full rounded-full border border-card/70 bg-card/75 py-ds-sm pl-ds-xl pr-ds-md text-label text-foreground backdrop-blur-xl placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-4 focus:ring-ring/25" data-oid="682c8b6ef2"
         />
       </div>
 
@@ -74,7 +74,7 @@ export function PatientQueue({ patients, selectedId, now, onSelect, onRemove, on
         </button>
       </div>
 
-      <ul className="-mx-ds-md flex snap-x gap-ds-sm overflow-x-auto px-ds-md pb-ds-xs md:-mx-ds-xl md:px-ds-xl xl:mx-0 xl:flex-col xl:overflow-visible xl:px-0 xl:pb-0" data-oid="044bfee25d" data-oid-text-editable="false" data-oid-text-source="expression:7babb7c22759|expression:c0e7045f9c11|expression:f50e68a0d1ce">
+      <ul className="-mx-ds-md flex snap-x gap-ds-sm overflow-x-auto px-ds-md pb-ds-xs md:-mx-ds-xl md:px-ds-xl xl:mx-0 xl:flex-col xl:overflow-visible xl:px-0 xl:pb-0" data-oid="044bfee25d" data-oid-text-editable="false" data-oid-text-source="expression:85ee8db8664e|expression:dfaf95b83146|expression:8fb35e2c73fa">
         {visible.map((p, index) => {
           const status = recheckStatus(p, now)
           return (
@@ -85,7 +85,7 @@ export function PatientQueue({ patients, selectedId, now, onSelect, onRemove, on
                 data-risk={p.risk}
                 aria-pressed={p.id === selectedId}
                 onClick={() => onSelect(p.id)}
-                className="group relative w-full overflow-hidden rounded-lg border border-border/60 bg-card py-ds-md pl-ds-lg pr-ds-md text-left shadow-sm transition-all hover:shadow-md aria-pressed:border-primary aria-pressed:ring-4 aria-pressed:ring-ring/25" data-oid="5d7cc783ef" data-oid-shared="true" data-oid-instance-targetable="true"
+                className="group relative w-full overflow-hidden rounded-lg border border-card/70 bg-card/75 py-ds-md pl-ds-lg pr-ds-md text-left shadow-sm backdrop-blur-xl transition-all hover:shadow-md aria-pressed:border-primary aria-pressed:bg-accent aria-pressed:ring-4 aria-pressed:ring-ring/25" data-oid="5d7cc783ef" data-oid-shared="true" data-oid-instance-targetable="true"
               >
                 <span
                   data-risk={p.risk}
@@ -141,7 +141,7 @@ export function PatientQueue({ patients, selectedId, now, onSelect, onRemove, on
           type="button"
           onClick={copyShift}
           disabled={patients.length === 0}
-          className="ds-button ds-button-secondary inline-flex flex-1 items-center justify-center gap-ds-sm disabled:opacity-50" data-oid="83b7613405" data-oid-text-editable="false" data-oid-text-source="expression:675beeda8b0c|expression:2454b3415bf0"
+          className="ds-button ds-button-secondary inline-flex flex-1 items-center justify-center gap-ds-sm disabled:opacity-50" data-oid="83b7613405" data-oid-text-editable="false" data-oid-text-source="expression:9eb3b1e30d4b|expression:2454b3415bf0"
         >
           {copied ? <Check className="h-4 w-4" data-oid="9a72c588dd" /> : <ClipboardList className="h-4 w-4" data-oid="cde4b87ab7" />}
           {copied ? "Copied" : "Copy shift handoff"}
