@@ -44,7 +44,7 @@ export default function Index() {
   }
 
   return (
-    <main className="min-h-screen bg-background bg-[radial-gradient(ellipse_at_top_left,var(--accent),transparent_45%),radial-gradient(ellipse_at_bottom_right,var(--secondary),transparent_40%)]" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
+    <main className="min-h-screen bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <AppHeader counts={counts} />
       <div className="mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-xl px-ds-xl py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
         <PatientQueue patients={sorted} selectedId={selected?.id ?? null} onSelect={setSelectedId} />

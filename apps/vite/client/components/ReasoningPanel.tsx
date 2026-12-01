@@ -18,7 +18,7 @@ export function ReasoningPanel({ result }: Props) {
               key={s.label}
               data-index={index}
               data-status={s.status}
-              className="flex items-start gap-ds-sm rounded-lg bg-success/10 p-ds-md data-[status=caution]:bg-accent data-[status=unknown]:bg-muted/50" data-oid="1450872317" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:a25a5625abd1|element:div"
+              className="flex items-start gap-ds-sm py-ds-xs" data-oid="1450872317" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:a25a5625abd1|element:div"
             >
               {s.status === "clear" ? (
                 <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-success" data-oid="9153f8c113" data-oid-shared="true" />
@@ -36,17 +36,17 @@ export function ReasoningPanel({ result }: Props) {
         </ul>
       </div>
 
-      <div className="rounded-xl bg-primary p-ds-lg text-primary-foreground" data-oid="82ab242244">
+      <div className="rounded-xl border border-border bg-card p-ds-lg text-foreground" data-oid="82ab242244">
         <h2 className="flex items-center gap-ds-sm font-heading text-[1.25rem] font-semibold" data-oid="547a3ed0b2">
-          <Brain className="h-5 w-5" data-oid="4c1b6bab6e" />
+          <Brain className="h-5 w-5 text-primary" data-oid="4c1b6bab6e" />
           How I got here
         </h2>
         <ol className="mt-ds-md flex flex-col gap-ds-md" data-oid="a7dc692674">
           {result.reasoning.map((r, index) => (
             <li key={index} className="flex gap-ds-md" data-oid="efce5662db" data-oid-shared="true" data-oid-instance-targetable="true">
-              <span className="font-display text-[1.5rem] font-bold leading-none opacity-60" data-oid="1ab2f074ac" data-oid-shared="true" data-oid-instance-targetable="true">{index + 1}</span>
+              <span className="font-display text-[1.25rem] font-bold leading-none text-primary" data-oid="1ab2f074ac" data-oid-shared="true" data-oid-instance-targetable="true">{index + 1}</span>
               <div data-oid="de6fe55413" data-oid-shared="true" data-oid-instance-targetable="true">
-                <p className="text-caption font-medium uppercase opacity-80" data-oid="acbb33304c" data-oid-shared="true" data-oid-instance-targetable="true">{stepTitles[index]}</p>
+                <p className="text-caption font-medium uppercase text-muted-foreground" data-oid="acbb33304c" data-oid-shared="true" data-oid-instance-targetable="true">{stepTitles[index]}</p>
                 <p className="mt-ds-xs text-label font-normal" data-oid="3d85be9825" data-oid-shared="true" data-oid-instance-targetable="true">{r}</p>
               </div>
             </li>

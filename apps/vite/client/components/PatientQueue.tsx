@@ -19,7 +19,6 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
           {patients.length} patients
         </span>
       </div>
-      <p className="text-label font-normal text-muted-foreground" data-oid="a8493e4eed">Sorted by risk, then most recent. Pick a patient to revisit their Quick Check.</p>
       <ul className="flex flex-col gap-ds-sm" data-oid="32a8d3e8b5">
         {patients.map((p, index) => (
           <li key={p.id} data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">
@@ -44,7 +43,7 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
                   {riskLabel[p.risk]}
                 </span>
               </span>
-              <span className="mt-ds-xs line-clamp-2 block text-label font-normal text-muted-foreground" data-oid="ce5faf153a" data-oid-shared="true" data-oid-instance-targetable="true">{p.input}</span>
+              <span className="mt-ds-xs line-clamp-1 block text-label font-normal text-muted-foreground" data-oid="ce5faf153a" data-oid-shared="true" data-oid-instance-targetable="true">{p.input}</span>
               <time className="mt-ds-sm block text-caption font-medium text-muted-foreground" data-oid="d8a018570e" data-oid-shared="true" data-oid-instance-targetable="true">
                 {p.createdAt.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
               </time>
