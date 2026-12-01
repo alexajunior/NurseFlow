@@ -37,7 +37,7 @@ export function TriageResultPanel({ result }: Props) {
             <p className="mt-ds-sm text-body opacity-90" data-oid="7ab0b89950">{riskText[result.risk].sub}</p>
           </div>
           <div className="shrink-0 text-right" data-oid="75edf071b6" data-oid-text-editable="false" data-oid-text-source="element:p|element:time|expression:ec1088cd11da">
-            <p className="text-caption font-medium uppercase opacity-80" data-oid="4341e6204b">Triaged</p>
+            <p className="text-caption font-medium uppercase opacity-80" data-oid="4341e6204b">Checked</p>
             <time className="font-heading text-[1.5rem] font-semibold" data-oid="2d23d7ca32">
               {result.createdAt.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
             </time>

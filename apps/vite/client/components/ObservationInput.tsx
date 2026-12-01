@@ -87,7 +87,7 @@ export function ObservationInput({ onSubmit }: Props) {
           <div className="flex items-center gap-ds-md" data-oid="0248c863a9">
             <span className="text-caption font-medium text-muted-foreground" data-oid="35e9cc7e82">⌘ / Ctrl + Enter</span>
             <button type="button" onClick={submit} disabled={!text.trim()} className="ds-button ds-button-primary disabled:opacity-50" data-oid="0a746ba118">
-              Triage patient
+              Run Quick Check
               <ArrowRight className="h-4 w-4" data-oid="a8b79bd54b" />
             </button>
           </div>

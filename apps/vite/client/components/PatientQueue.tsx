@@ -19,7 +19,7 @@ export function PatientQueue({ patients, selectedId, onSelect }: Props) {
           {patients.length} patients
         </span>
       </div>
-      <p className="text-label font-normal text-muted-foreground" data-oid="a8493e4eed">Sorted by risk, then most recent. Pick a patient to revisit their triage.</p>
+      <p className="text-label font-normal text-muted-foreground" data-oid="a8493e4eed">Sorted by risk, then most recent. Pick a patient to revisit their Quick Check.</p>
       <ul className="flex flex-col gap-ds-sm" data-oid="32a8d3e8b5">
         {patients.map((p, index) => (
           <li key={p.id} data-oid="485b55e48d" data-oid-shared="true" data-oid-instance-targetable="true">

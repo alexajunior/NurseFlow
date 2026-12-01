@@ -14,7 +14,7 @@ export function AppHeader({ counts }: Props) {
           </div>
           <div data-oid="63ee55585a">
             <p className="font-heading text-[1.375rem] font-semibold leading-none tracking-tight text-foreground" data-oid="29cc5e3f55">NurseFlow</p>
-            <p className="mt-ds-xs text-caption font-medium text-muted-foreground" data-oid="a20b3dc1c7">AI triage for busy nurses</p>
+            <p className="mt-ds-xs text-caption font-medium text-muted-foreground" data-oid="a20b3dc1c7">Quick Check for busy nurses</p>
           </div>
         </div>
         <div className="flex items-center gap-ds-lg" data-oid="7d112d9099">
