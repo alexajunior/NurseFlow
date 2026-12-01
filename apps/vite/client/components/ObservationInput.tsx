@@ -20,7 +20,7 @@ export function ObservationInput({ onSubmit }: Props) {
         New observation
       </label>
       <p className="mt-ds-xs text-label font-normal text-muted-foreground" data-oid="01628e92f2">
-        Type it the way you'd say it at the bedside — name, vitals, allergies.
+        Type it the way you measured it — name, vitals, allergies.
       </p>
       <textarea
         id="observation"
