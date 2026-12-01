@@ -1,12 +1,5 @@
 # NurseFlow
 AI for busy nurses
-# 🏥 NurseFlow Agent
-
-**Real-time AI triage agent for nurses worldwide**  
-
-## 🔴 LIVE DEMO
-**[Test NurseFlow Live](https://my-elasticsearch-project-f0ceca.kb.us-east-1.aws.elastic.cloud/app/agent_builder/conversations/new?agent_id=nurseflow)**  
-Click → Agent Builder → Test tab → Try: `"Maria fever 102 pulse 115"`
 
 ## 🎯 Problem Solved
 **Nurses waste 10+ minutes per patient** checking scattered vitals across apps, notes, monitors.  
@@ -32,17 +25,17 @@ PATIENT: Maria | RISK: 🔴 HIGH FEVER | ACTION: Acetaminophen 1g, notify MD, re
 ```
 
 ## 🛠 Tech Stack
-- ✅ **Elasticsearch Agent Builder** (zero custom code)
-- ✅ Multi-step reasoning workflow
-- ✅ Serverless deployment (free tier)
-- ✅ Global WHO medical standards
+- **Elasticsearch Agent Builder** (zero custom code)
+- Multi-step reasoning workflow
+- Serverless deployment (free tier)
+- Global WHO medical standards
 
-## 📊 Impact Metrics
+## Impact Metrics
 - **83% faster triage** (2sec vs 10min)
 - **Zero missed steps** (structured format)
 - **Works worldwide** (universal protocols)
 
-## 🚀 Why This Is Useful
+## Why This Is Useful
 - Perfect **domain-specific agent** (healthcare triage)
 - Clear **multi-step reasoning** demo
 - **Measurable impact** for busy clinics
