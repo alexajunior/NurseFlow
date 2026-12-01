@@ -1,5 +1,6 @@
 import { Clock } from "lucide-react"
 import { LogoMark } from "./LogoMark"
+import "./shine.css"
 
 interface Props {
   counts: { high: number; elevated: number; stable: number }
@@ -12,7 +13,7 @@ export function AppHeader({ counts }: Props) {
         <div className="flex items-center gap-ds-sm" data-oid="9010ad04e0">
           <LogoMark />
           <div data-oid="63ee55585a">
-            <p className="font-heading text-[1.25rem] font-semibold leading-none tracking-[-0.02em] text-background" data-oid="29cc5e3f55">Nurse<span className="text-accent" data-oid="3d5b68a5d8">Flow</span></p>
+            <p className="font-heading text-[1.25rem] font-semibold leading-none tracking-[-0.02em] nf-shine bg-gradient-to-r from-ring via-background to-ring bg-clip-text text-transparent" data-oid="29cc5e3f55">Nurse<span className="font-bold" data-oid="3d5b68a5d8">Flow</span></p>
             <p className="mt-ds-xs hidden text-caption font-medium text-background/75 sm:block" data-oid="a20b3dc1c7">Quick Check for busy nurses</p>
           </div>
         </div>
