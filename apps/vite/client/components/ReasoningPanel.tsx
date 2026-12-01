@@ -9,7 +9,7 @@ const stepTitles = ["Extract identity & vitals", "Classify risk", "Check safety 
 
 export function ReasoningPanel({ result }: Props) {
   return (
-    <aside className="flex flex-col gap-ds-lg" data-oid="0d5547a4ee" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:1b638dd98bc2|element:p">
+    <aside className="flex flex-col gap-ds-lg" data-oid="0d5547a4ee" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true" data-oid-text-editable="false" data-oid-text-source="element:div|element:div|expression:9dea4fa54274|element:p">
       <div className="rounded-xl border border-border bg-card p-ds-lg" data-oid="b2d1276f88">
         <h2 className="font-heading text-[1.25rem] font-semibold text-foreground" data-oid="704685dc63">Safety checks</h2>
         <ul className="mt-ds-md flex flex-col gap-ds-sm" data-oid="0a67710c92">
@@ -18,7 +18,7 @@ export function ReasoningPanel({ result }: Props) {
               key={s.label}
               data-index={index}
               data-status={s.status}
-              className="flex items-start gap-ds-sm rounded-lg bg-success/10 p-ds-md data-[status=caution]:bg-accent data-[status=unknown]:bg-muted/50" data-oid="1450872317" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:07ebc6c18552|element:div"
+              className="flex items-start gap-ds-sm rounded-lg bg-success/10 p-ds-md data-[status=caution]:bg-accent data-[status=unknown]:bg-muted/50" data-oid="1450872317" data-oid-shared="true" data-oid-instance-targetable="true" data-oid-text-editable="false" data-oid-text-source="expression:a25a5625abd1|element:div"
             >
               {s.status === "clear" ? (
                 <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-success" data-oid="9153f8c113" data-oid-shared="true" />
