@@ -86,7 +86,7 @@ export default function Index() {
   return (
     <main className="relative min-h-screen overflow-x-clip bg-background" data-oid="889969cd11" data-oid-component-root="true" data-oid-callsite-deletable="true" data-oid-callsite-single="true">
       <AppHeader counts={counts} />
-      <div className="relative mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[320px_1fr_400px]" data-oid="7bdde293a9" data-oid-text-editable="false">
+      <div className="relative mx-auto grid max-w-[1840px] grid-cols-1 gap-ds-lg px-ds-md py-ds-lg md:gap-ds-xl md:px-ds-xl md:py-ds-xl xl:grid-cols-[300px_minmax(0,1fr)_360px] xl:gap-ds-lg 2xl:grid-cols-[340px_minmax(0,1fr)_400px] 2xl:gap-ds-xl" data-oid="7bdde293a9" data-oid-text-editable="false">
         <PatientQueue patients={sorted} selectedId={selected?.id ?? null} now={now} onSelect={setSelectedId} onRemove={handleRemove} onReset={handleReset} />
         <div className="order-first flex min-w-0 flex-col gap-ds-lg md:gap-ds-xl xl:order-none" data-oid="0ac3bbee39" data-oid-text-editable="false">
           <ObservationInput editing={editing} onSubmit={handleSubmit} onCancelEdit={() => setEditingId(null)} />
